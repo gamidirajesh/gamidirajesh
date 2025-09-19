@@ -1,0 +1,64 @@
+# ───────────────────────────────
+# Terraform files
+# ───────────────────────────────
+
+# Local .terraform directories
+**/.terraform/*
+.terraform*
+
+# Terraform state files
+*.tfstate
+*.tfstate.*
+
+# Crash logs
+crash.log
+crash.*.log
+
+# Terraform variable files (may contain secrets)
+*.tfvars
+*.tfvars.json
+
+# Override files
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+
+# Plan files
+*.plan
+terraform.tfplan
+
+# Sensitive provider settings
+.terraformrc
+terraform.rc
+
+# ───────────────────────────────
+# Lambda / Python build artifacts
+# ───────────────────────────────
+# Terraform-created zip archives
+*.zip
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environments
+.venv/
+env/
+venv/
+ENV/
+
+# ───────────────────────────────
+# IDE/editor files
+# ───────────────────────────────
+.vscode/
+.idea/
+*.iml
+
+# ───────────────────────────────
+# OS-specific cruft
+# ───────────────────────────────
+.DS_Store
+Thumbs.db
